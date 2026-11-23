@@ -173,4 +173,11 @@ footer{
         transform: scale(-5px);
     }
 
+    .copy {
+        margin-top: auto;
+        font-size: 14px;
+        color: #d1d5db;
+        text-align: center;
+    }
+
 };
