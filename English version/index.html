@@ -4,11 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My website introduction</title>
+    <link rel="icon" type="image/x-icon" href="../DucktapeDeveloper9999.ico">
     <link href="/main-page style.css" rel="stylesheet">
     <script src="https://kit.fontawesome.com/82313681e3.js" crossorigin="anonymous"></script>
   </head>
-  <body>
+  <body class="darkmode">
     <header>
+      <img id="logo" src="/DucktapeDeveloper9999.ico" alt="DucktapeDeveloper9999">
       <h1 class="title">My website introduction</h1>
       <nav class="menu">
         <ul>
@@ -27,6 +29,10 @@
           <img src="https://flagcdn.com/w40/us.png" alt="Bandera de los Estados Unidos" class="flag-icon">
         </a>
       </div>
+      <button class="theme-toggle" onclick="ToggleTheme()">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#fff"><path d="M12,21q-3.75,0-6.38-2.63T3,12T5.63,5.63T12,3q0.35,0 0.69,0.02q0.34,0.02 0.66,0.07q-1.03,0.73-1.64,1.89T11.1,7.5q0,2.25 1.57,3.82T16.5,12.9q1.38,0 2.53-0.61t1.88-1.64q0.05,0.33 0.07,0.66T21,12q0,3.75-2.63,6.38T12,21Z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#fff"><path d="M8.46,15.54Q7,14.08 7,12Q7,9.92 8.46,8.46T12,7t3.54,1.46T17,12t-1.46,3.54T12,17q-2.07,0-3.54-1.46ZM5,13H1V11H5v2Zm18,0H19V11h4v2ZM11,5V1h2V5H11Zm0,18V19h2v4H11ZM6.4,7.75L3.88,5.32L5.3,3.85l2.4,2.5L6.4,7.75Zm12.3,12.4l-2.42-2.52l1.32-1.38l2.52,2.43L18.7,20.15ZM16.25,6.4l2.43-2.52L20.15,5.3l-2.5,2.4l-1.4-1.3ZM3.85,18.7l2.53-2.43L7.75,17.6L5.33,20.13L3.85,18.7Z"/></svg>
+      </button>
     </header>
 
     <main>
@@ -103,7 +109,16 @@
            <p>
              Here, I would like to dive deeper into my current work, projects, concepts, and ideas, as well as how I bring each of them to life. I’ll start with my first project from the MBO4 Software Developer course: <strong><em>DinoInfoDex</em></strong>. I’ll admit, the name sounds quite similar to sites like "Pokédex" and the underlying concept is also quite alike—though there are many key differences. For instance, my project allows users to toggle between light, dark, and system-default display modes, a feature that is not present in "Pokédex". Furthermore, in <strong><em>DinoInfoDex</em></strong>, I’ve incorporated elements like a community section, an FAQ, and the ability for users to contribute to the information provided for each dinosaur species; this, in fact, explains the project's name. <br><br> 
              <img id="img1" src="/Imagenes/20260909_145627.jpg" alt="Allosaurus Skeleton">
-             The project also supports four languages: Spanish, English, Portuguese, and French (which was the latest update I implemented). All the information featured in the project is sourced from <strong>Wikipedia</strong>—a reliable, publicly accessible resource. This streamlines my workflow, as I generally don’t need to seek permission from individual authors, which would otherwise be a very time-consuming process. To be honest, this project was far from easy; I spent two weeks coding it (with the help of <strong>Copilot</strong> and <strong>YouTube</strong> tutorials). When I finally tested it, I wasn't happy with the result at all, so I scrapped everything and spent another week redesigning it to match the vision I truly wanted. I watched numerous tutorials and absorbed as much as I could. I then integrated code snippets from these tutorials while adding my own unique touches—such as the project’s theme, color palette, and information, etc. <br><br> However, some things weren’t working quite right. I began to explore VS Code, the software I use for my projects (including this website). Then I discovered something interesting: it contained all the necessary information regarding "agents" (AI-powered coding assistants). I started using them for my project. I must admit, the process wasn’t always as clean as I would have liked. Some tasks were quite complex to handle on my own — such as translating the information for each of the 200 species on the site into four different languages, or connecting the website to a data source to retrieve that information. Consequently, I spent another three weeks getting the site to function exactly as I had envisioned. Although my understanding of <em>programming</em> was still quite abstract, I had built the foundation myself, with the help of tutorials. While learning from tutorials isn’t always the ideal way to master programming, it’s certainly better than nothing. <br><br> About a month ago, I started learning to <em>program</em> on my phone using an app called Mimo. Yeah, I know ,that name might sound a bit funny, I gradually began to grasp concepts like if, else, const, let, and console.log. This gave me more confidence in my work, as I was no longer just fumbling in the dark. When I finished the project, I presented it to my teacher and explained how I had built it. He then asked me about topics like GDPR, licensing, copyright, GitHub, and various other tools—things I hadn’t even realized were part of <em>programming</em>. I began targeting additional tasks to better understand how to approach future projects, eventually moving on to learn <em>programming</em> through Codecademy. Since then, I’ve continued to build my foundational knowledge — using both Mimo and Codecademy. I now feel much more confident working with code, and I have a solid grasp of many more concepts and how to apply them. <br><br> I want to improve <strong><em>DinoInfoDex</em></strong> for many reasons, but the most significant ones include flaws in the translations into other languages, as well as issues with searching for species and using categories (such as country, length, weight, or the period in which a dinosaur lived). What bothers me most, however, is that the site takes too long to load. For this reason, I want to enhance my skills in JavaScript, CSS, and HTML by working on an increasing number of projects and exercises, watching tutorials, and seeking advice from my peers, more experienced programmers, and my teachers.
+             The project also supports four languages: Spanish, English, Portuguese, and French (which was the latest update I implemented). All the information featured in the project is sourced from <strong>Wikipedia</strong>—a reliable, publicly accessible resource. This streamlines my workflow, as I generally don’t need to seek permission from individual authors, which would otherwise be a very time-consuming process. To be honest, this project was far from easy; I spent two weeks coding it (with the help of <strong>Copilot</strong> and <strong>YouTube</strong> tutorials). When I finally tested it, I wasn't happy with the result at all, so I scrapped everything and spent another week redesigning it to match the vision I truly wanted. I watched numerous tutorials and absorbed as much as I could. I then integrated code snippets from these tutorials while adding my own unique touches—such as the project’s theme, color palette, and information, etc. <br><br> However, some things weren’t working quite right. I began to explore VS Code, the software I use for my projects (including this website). Then I discovered something interesting: it contained all the necessary information regarding "agents" (AI-powered coding assistants). I started using them for my project. I must admit, the process wasn’t always as clean as I would have liked. Some tasks were quite complex to handle on my own — such as translating the information for each of the 200 species on the site into four different languages, or connecting the website to a data source to retrieve that information. Consequently, I spent another three weeks getting the site to function exactly as I had envisioned. Although my understanding of <em>programming</em> was still quite abstract, I had built the foundation myself, with the help of tutorials. While learning from tutorials isn’t always the ideal way to master programming, it’s certainly better than nothing. 
+             <br><br> 
+             About a month ago, I started learning to <em>program</em> on my phone using an app called Mimo. Yeah, I know ,that name might sound a bit funny, 
+             I gradually began to grasp concepts like if, else, const, let, and console.log. This gave me more confidence in my work, as I was no longer just fumbling in the dark. 
+             When I finished the project, I presented it to my teacher and explained how I had built it. He then asked me about topics like GDPR, licensing, copyright, GitHub, and various other tools—things I hadn’t even realized were part of <em>programming</em>. I began targeting additional tasks to better understand how to approach future projects, eventually moving on to learn <em>programming</em> through Codecademy. Since then, I’ve continued to build my foundational knowledge — using
+             both Mimo and Codecademy. I now feel much more confident working with code, and I have a solid grasp of many more concepts and how to apply them. 
+             <br><br> 
+             I want to improve <strong><em>DinoInfoDex</em></strong> for many reasons, but the most significant ones include flaws in the translations into other languages, as well as issues with searching for species and using categories (such as country, length,
+             weight, or the period in which a dinosaur lived). What bothers me most, however, is that the site takes too long to load. For this reason, I want to enhance my skills in JavaScript, CSS, and HTML by working
+             on an increasing number of projects and exercises, watching tutorials, and seeking advice from my classmates, more experienced programmers, and my teachers.
            </p>
          </div>
        </article>
@@ -112,8 +127,8 @@
 
    <footer>
      <div class="Additional information">
-       <a href="#">Additional information</a>
-       <a href="#">FAQ</a>
+       <a href="/English version/Additional info.html">Additional information</a>
+       <a href="/English version/FAQ.html">FAQ</a>
        <a href="#">Help</a>
        <a href="/English version/Contact.html">Contact</a>
        <a href="#">Return to the begining</a>
@@ -135,10 +150,10 @@
       </div>
 
      <div class="copy">
-          Copyright 2026 - DucktapeDeveloper9999
+        <small>&copy; 2026 - DucktapeDeveloper9999</small>
       </div>
    </footer>
 
-   <script src="./JavaScript.js/app.js"></script>
+   <script src="../JavaScript.js/app.js"></script>
   </body>
 </html>
