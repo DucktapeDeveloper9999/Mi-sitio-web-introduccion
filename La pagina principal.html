@@ -18,31 +18,31 @@
           <li><a href="#nota" data-section="header" data-value="note">Nota</a></li>
           <li><a href="#quien-soy" data-section="header" data-value="who I am?">¿Quién soy?</a></li>
           <li><a href="#mis-primeros-pasos" data-section="header" data-value="my first steps as an programmer">Mis primeros pasos como un programador</a></li>
-          <li><a href="#mis-metas-y-mis-ideas" data-section="header" data-value="my goals and my ideas">Mis metas e ideas</a></li>
+          <li><a href="#mis-metas-e-ideas" data-section="header" data-value="my goals and ideas">Mis metas e ideas</a></li>
         </ul>
       </nav>
       <div class="idiomas">
         <a class="lang-button active" data-idioma="es" href="#">
           <img src="https://flagcdn.com/w40/mx.png" alt="Bandera de México" class="flag-icon">
         </a>
-        <a class="lang-button" data-idioma="en" href="/English version/index.html">
+        <a class="lang-button" data-idioma="en" href="/English version/Main page.html">
           <img src="https://flagcdn.com/w40/us.png" alt="Bandera de los Estados Unidos" class="flag-icon">
         </a>
       </div>
-      <button class="theme-toggle" onclick="ToggleTheme()">
+      <button class="theme-toggle" onclick="ToggleTheme()" aria-label="dark/light switch">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#fff"><path d="M12,21q-3.75,0-6.38-2.63T3,12T5.63,5.63T12,3q0.35,0 0.69,0.02q0.34,0.02 0.66,0.07q-1.03,0.73-1.64,1.89T11.1,7.5q0,2.25 1.57,3.82T16.5,12.9q1.38,0 2.53-0.61t1.88-1.64q0.05,0.33 0.07,0.66T21,12q0,3.75-2.63,6.38T12,21Z"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#fff"><path d="M8.46,15.54Q7,14.08 7,12Q7,9.92 8.46,8.46T12,7t3.54,1.46T17,12t-1.46,3.54T12,17q-2.07,0-3.54-1.46ZM5,13H1V11H5v2Zm18,0H19V11h4v2ZM11,5V1h2V5H11Zm0,18V19h2v4H11ZM6.4,7.75L3.88,5.32L5.3,3.85l2.4,2.5L6.4,7.75Zm12.3,12.4l-2.42-2.52l1.32-1.38l2.52,2.43L18.7,20.15ZM16.25,6.4l2.43-2.52L20.15,5.3l-2.5,2.4l-1.4-1.3ZM3.85,18.7l2.53-2.43L7.75,17.6L5.33,20.13L3.85,18.7Z"/></svg>
       </button>
     </header>
 
     <main class="main">
-      <section class="section" id="welcome">
+      <section class="section" id="bienvenido">
         <article>
-          <div id="bienvenido">
+          <div id="bienvenido" class="bienvenido-box">
             <br>
-            <h1 data-section="welcome" data-value="title">¡Bienvenido a mi sitio web!</h1>
+            <h1 data-section="bienvenido" data-value="title">¡Bienvenido a mi sitio web!</h1>
             <br>
-            <p data-section="welcome" data-value="text">
+            <p data-section="bienvenido" data-value="text">
               Bienvenidos a mi sitio web de introducción, donde voy a presentarme y compartir algo sobre mí.
               En este sitio hablaré sobre mi persona y sobre mi camino como <strong><em>programador</em></strong> (aunque todavía soy un principiante en este campo).
               También compartiré mi historia sobre cómo empecé a programar, mis ideas, mis metas y mis objetivos, tanto los actuales como los que quiero lograr en el futuro.
@@ -55,10 +55,10 @@
       <br>
       <br>
 
-      <section class="section" id="note">
+      <section class="section" id="nota">
         <article>
-          <div id="nota">
-            <p>
+          <div id="nota" class="nota-box">
+            <p id="nota">
               <em>
                 P.S.: Este sitio web se editará muchas veces en el futuro, así que tomen esto en cuenta, por favor.
                 ¡Gracias por su atención y les deseo una buena lectura!
@@ -71,12 +71,12 @@
       <br>
       <br>
 
-      <section class="section" id="who I am?">
+      <section class="section" id="¿quién soy?">
         <article>
-          <div id="quien-soy">
-            <h2 data-section="who I am?" data-value="title">¿Quién soy?</h2>
+          <div id="quien-soy" class="quien-soy-box">
+            <h2 data-section="¿quién soy?" data-value="title">¿Quién soy?</h2>
             <br>
-            <p data-section="who I am?" data-value="text">
+            <p data-section="¿quién soy?" data-value="text">
               Hola, mi nombre es <strong>Valerio</strong>. Tengo 21 años y soy estudiante de <em>programación</em>.
               Vivo en <strong>Países Bajos</strong>, concretamente en <strong>Deventer</strong>, una ciudad situada en la provincia de <em>Overijssel</em>.
               Actualmente vivo con mi familia, que está compuesta por mi madre, mi hermana menor y mi gato.
@@ -107,12 +107,12 @@
       <br>
       <br>
 
-      <section class="section" id="my first steps as an programmer">
+      <section class="section" id="mis primeros pasos como un programador">
         <article>
-          <div id="mis-primeros-pasos">
-            <h2 data-section="my first steps as an programmer" data-value="title">Mis primeros pasos como un programador</h2>
+          <div id="mis-primeros-pasos" class="mis-primeros-pasos-box">
+            <h2 data-section="mis primeros pasos como un programador" data-value="title">Mis primeros pasos como un programador</h2>
             <br>
-            <p data-section="my first steps as an programmer" data-value="text">
+            <p data-section="mis primeros pasos como un programador" data-value="text">
               En esta sección quiero contar sobre mis primeros pasos en el mundo de la <em>programación</em> y cómo se me ocurrió la idea de convertirme en <strong><em>programador</em></strong>.
               Mi encuentro con la programación fue bastante inesperado. Todo comenzó cuando yo era pasante en <strong><em>OOZ Zwolle</em></strong>, una organización que ayuda a mejorar la calidad de la educación para niños y jóvenes hasta 18 años.
               Allí trabajaba como pasante en el departamento de <em>IT</em>, y la mayoría de mis tareas no tenían nada que ver con la programación.
@@ -156,12 +156,12 @@
       <br>
       <br>
 
-      <section class="section" id="my goals and ideas">
+      <section class="section" id="mis metas e ideas"> 
         <article>
-          <div id="mis-metas-y-mis-ideas">
-            <h2 data-section="my goals and ideas" data-value="title">Mis metas e ideas</h2>
+          <div id="mis-metas-e-ideas" class="mis-metas-e-ideas-box">
+            <h2 data-section="mis metas e ideas" data-value="title">Mis metas e ideas</h2>
             <br>
-            <p data-section="my goals and ideas">
+            <p data-section="mis metas e ideas">
               Aquí quiero profundizar más en mi trabajo actual, mis proyectos, mis conceptos, mis ideas y la realización de cada una de ellas.
               Quiero empezar con mi primer proyecto en el curso de MBO4 Software Developer, llamado <strong><em>DinoInfoDex</em></strong>.
               Lo admito: el nombre suena muy parecido al de sitios web como "Pokédex", y la base también es muy parecida, pero hay muchas diferencias.
@@ -211,17 +211,17 @@
       </div>
 
       <div class="social">
-          <a href="https://www.instagram.com/valerio09749/">
-               <i class="fa-brands fa-instagram"></i>
+          <a href="https://www.instagram.com/valerio09749/" aria-label="Perfil de Instagram">
+               <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           </a>
-          <a href="https://www.facebook.com/profile.php?id=100067818378986&locale=es_LA">
-               <i class="fa-brands fa-facebook"></i>
+          <a href="https://www.facebook.com/profile.php?id=100067818378986&locale=es_LA" aria-label="Perfil de Facebook">
+               <i class="fa-brands fa-facebook" aria-hidden="true"></i>
           </a>
-          <a href="https://www.reddit.com/user/Expensive-Grand-1082/">
-               <i class="fa-brands fa-reddit"></i>
+          <a href="https://www.reddit.com/user/Expensive-Grand-1082/" aria-label="Perfil de Reddit">
+               <i class="fa-brands fa-reddit" aria-hidden="true"></i>
           </a>
-          <a href="https://github.com/DucktapeDeveloper9999">
-               <i class="fa-brands fa-github"></i>
+          <a href="https://github.com/DucktapeDeveloper9999" aria-label="Perfil de Github">
+               <i class="fa-brands fa-github" aria-hidden="true"></i>
           </a>
       </div>
 
