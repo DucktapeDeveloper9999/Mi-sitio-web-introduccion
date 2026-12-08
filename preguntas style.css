@@ -178,11 +178,18 @@ main {
   padding-bottom: 140px;
 }
 
-h2 {
+h1{
   color: var(--text-header);
   text-align: center;
   font-family: "Georgia";
-  text-shadow: 0 2px 4px var(--box-shadow);
+  text-shadow: 0 4px 6px var(--text-header-shadow);
+}
+
+h2 {
+  color: var(--heading-section);
+  text-align: center;
+  font-family: "Georgia";
+  text-shadow: 0 2px 4px var(--text-header-shadow);
 }
 
 p {

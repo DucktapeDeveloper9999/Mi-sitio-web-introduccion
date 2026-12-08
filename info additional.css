@@ -181,6 +181,14 @@ em {
   text-shadow: 0 1px 2px var(--text-header-shadow);
 }
 
+h1{
+  color: var(--text-main);
+  text-align: center;
+  font-family: "Georgia";
+  text-shadow: 0 4px 6px var(--text-header-shadow);
+  text-shadow: 1.5px 1.5px 3px turquoise, 2.5px 2.5px 5px violet;
+}
+
 h2 {
   color: var(--heading-section);
   text-align: center;
